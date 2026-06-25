@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alex Chen — Full Stack Web Developer & UI Designer">
+  <title>Alex Chen · Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- GSAP + Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════ CURSOR ═══════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════ LOADER ═══════ -->
+  <div id="page-loader">
+    <div class="loader-count" id="loader-count">0</div>
+    <div class="loader-bar-track"><div class="loader-bar-fill" id="loader-bar"></div></div>
+    <div class="loader-label">Loading Portfolio</div>
+  </div>
+
+  <!-- ═══════ NAVBAR ═══════ -->
+  <nav id="navbar">
+    <div class="nav-logo">AC</div>
+    <nav class="nav-center">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects-section">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="nav-availability">
+        <span class="avail-dot"></span>
+        Available
+      </div>
+      <button class="hamburger-btn" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════ HERO ═══════ -->
+  <section id="hero">
+    <div class="hero-bg-text">PORTFOLIO</div>
+
+    <div class="hero-top-bar">
+      <span class="hero-year">© 2026</span>
+      <span class="hero-scroll-hint">Scroll to explore</span>
+    </div>
+
+    <!-- Fixed image right side -->
+    <div class="hero-img-fixed">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" alt="Alex Chen">
+      <div class="hero-img-overlay"></div>
+    </div>
+
+    <div class="hero-main">
+      <div class="hero-name-tag">Alex Chen — Full Stack Developer</div>
+
+      <h1 class="hero-headline">
+        <span class="headline-line"><span class="headline-line-inner">BUILDING</span></span>
+        <span class="headline-line"><span class="headline-line-inner">DIGITAL</span></span>
+        <span class="headline-line"><span class="headline-line-inner">PRODUCTS.</span></span>
+      </h1>
+
+      <div class="hero-bottom">
+        <div class="hero-stat">
+          <div class="stat-number" data-target="120" data-suffix="+">0</div>
+          <div class="stat-text">Projects Completed</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number" data-target="5" data-suffix="yr">0</div>
+          <div class="stat-text">Years Experience</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number" data-target="60" data-suffix="+">0</div>
+          <div class="stat-text">Happy Clients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ MARQUEE ═══════ -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-inner" id="marquee-1">
+        <span class="marquee-item">React</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Next.js</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">TypeScript</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Node.js</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">UI Design</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">GSAP</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">PostgreSQL</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">AWS</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Docker</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Web Dev</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">React</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Next.js</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">TypeScript</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Node.js</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">UI Design</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">GSAP</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">PostgreSQL</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">AWS</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Docker</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">Web Dev</span>
+        <span class="marquee-sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════ ABOUT ═══════ -->
+  <section id="about">
+    <div class="about-left">
+      <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?w=800&q=80" alt="Code">
+      <div class="about-img-overlay"></div>
+      <div class="about-img-label">Mumbai, India · 2026</div>
+    </div>
+
+    <div class="about-right">
+      <div class="section-num">02 / About</div>
+
+      <h2 class="about-title">
+        <span class="reveal-line"><span class="reveal-inner">Crafting</span></span>
+        <span class="reveal-line"><span class="reveal-inner">Exceptional</span></span>
+        <span class="reveal-line"><span class="reveal-inner">Experiences.</span></span>
+      </h2>
+
+      <div class="about-bio-block">
+        <p>
+          I'm a <strong>Full Stack Developer</strong> who bridges the gap between
+          design and engineering. Every project I touch is built with <strong>performance,
+          accessibility, and elegance</strong> at its core.
+        </p>
+        <p>
+          From complex data-driven dashboards to consumer-facing web apps,
+          I deliver solutions that are not just functional — they're <strong>memorable</strong>.
+        </p>
+      </div>
+
+      <div class="about-stats-row">
+        <div class="about-stat-item">
+          <span class="astat-num" data-target="120" data-suffix="+">0</span>
+          <span class="astat-label">Projects</span>
+        </div>
+        <div class="about-stat-item">
+          <span class="astat-num" data-target="5" data-suffix="+">0</span>
+          <span class="astat-label">Years Exp.</span>
+        </div>
+        <div class="about-stat-item">
+          <span class="astat-num" data-target="60" data-suffix="+">0</span>
+          <span class="astat-label">Clients</span>
+        </div>
+      </div>
+
+      <a href="#contact" class="about-cta">
+        Let's Collaborate
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════ SERVICES ═══════ -->
+  <section id="services">
+    <div class="services-header">
+      <h2 class="services-title">
+        <span class="reveal-line"><span class="reveal-inner">What I Do</span></span>
+      </h2>
+      <p class="services-sub">Full-cycle digital product development from concept to deployment.</p>
+    </div>
+
+    <div class="services-list">
+      <div class="service-row">
+        <span class="service-num">01</span>
+        <span class="service-name">Web Development</span>
+        <div class="service-tags">
+          <span>React</span><span>Next.js</span><span>TypeScript</span>
+        </div>
+        <span class="service-arrow">↗</span>
+      </div>
+      <div class="service-row">
+        <span class="service-num">02</span>
+        <span class="service-name">UI / UX Design</span>
+        <div class="service-tags">
+          <span>Figma</span><span>Prototyping</span><span>Design System</span>
+        </div>
+        <span class="service-arrow">↗</span>
+      </div>
+      <div class="service-row">
+        <span class="service-num">03</span>
+        <span class="service-name">Full Stack Apps</span>
+        <div class="service-tags">
+          <span>Node.js</span><span>PostgreSQL</span><span>AWS</span>
+        </div>
+        <span class="service-arrow">↗</span>
+      </div>
+      <div class="service-row">
+        <span class="service-num">04</span>
+        <span class="service-name">Performance Audit</span>
+        <div class="service-tags">
+          <span>Lighthouse</span><span>Core Web Vitals</span>
+        </div>
+        <span class="service-arrow">↗</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ PROJECTS (HORIZONTAL SCROLL) ═══════ -->
+  <section id="projects-section">
+    <div class="projects-sticky-header">
+      <div>
+        <h2 class="projects-title">
+          <span class="reveal-line"><span class="reveal-inner">Selected Work</span></span>
+        </h2>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:12px;">
+        <span class="projects-count">06 Projects</span>
+        <span class="projects-scroll-hint">Drag to explore <span class="h-arrow">→</span></span>
+      </div>
+    </div>
+
+    <div class="h-scroll-outer" id="h-scroll-outer">
+      <div class="h-scroll-track" id="h-scroll-track">
+
+        <article class="project-card-h">
+          <div class="proj-img">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&q=80" alt="E-Commerce">
+            <span class="proj-cat-tag">Web App</span>
+            <div class="proj-img-overlay">
+              <div class="proj-view-btn">View</div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-index">01 / 06</span><span class="proj-year">2025</span></div>
+            <h3 class="proj-title">E-Commerce Platform</h3>
+            <p class="proj-desc">Full-stack e-commerce with real-time inventory, Stripe payments, and admin dashboard.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">React</span>
+              <span class="proj-tag">Node.js</span>
+              <span class="proj-tag">MongoDB</span>
+              <span class="proj-tag">Stripe</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card-h">
+          <div class="proj-img">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80" alt="Dashboard">
+            <span class="proj-cat-tag">SaaS</span>
+            <div class="proj-img-overlay">
+              <div class="proj-view-btn">View</div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-index">02 / 06</span><span class="proj-year">2025</span></div>
+            <h3 class="proj-title">Analytics Dashboard</h3>
+            <p class="proj-desc">Real-time data visualization with D3.js charts, dark mode, and CSV export.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Vue.js</span>
+              <span class="proj-tag">D3.js</span>
+              <span class="proj-tag">Express</span>
+              <span class="proj-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card-h">
+          <div class="proj-img">
+            <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=700&q=80" alt="AI Tool">
+            <span class="proj-cat-tag">AI</span>
+            <div class="proj-img-overlay">
+              <div class="proj-view-btn">View</div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-index">03 / 06</span><span class="proj-year">2024</span></div>
+            <h3 class="proj-title">AI Content Generator</h3>
+            <p class="proj-desc">OpenAI-powered tool with custom templates, history tracking, and team workspace.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Next.js</span>
+              <span class="proj-tag">OpenAI</span>
+              <span class="proj-tag">Prisma</span>
+              <span class="proj-tag">Tailwind</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card-h">
+          <div class="proj-img">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=700&q=80" alt="Banking">
+            <span class="proj-cat-tag">Design</span>
+            <div class="proj-img-overlay">
+              <div class="proj-view-btn">View</div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-index">04 / 06</span><span class="proj-year">2024</span></div>
+            <h3 class="proj-title">Banking App UI</h3>
+            <p class="proj-desc">Premium fintech mobile app with biometric auth flow and 40+ custom screens.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Figma</span>
+              <span class="proj-tag">Prototyping</span>
+              <span class="proj-tag">UI/UX</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card-h">
+          <div class="proj-img">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&q=80" alt="Real Estate">
+            <span class="proj-cat-tag">Web App</span>
+            <div class="proj-img-overlay">
+              <div class="proj-view-btn">View</div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-index">05 / 06</span><span class="proj-year">2024</span></div>
+            <h3 class="proj-title">Real Estate Platform</h3>
+            <p class="proj-desc">Property listings with Google Maps, virtual tours, and mortgage calculator.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">React</span>
+              <span class="proj-tag">Maps API</span>
+              <span class="proj-tag">Firebase</span>
+              <span class="proj-tag">TypeScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card-h">
+          <div class="proj-img">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=700&q=80" alt="Social">
+            <span class="proj-cat-tag">AI</span>
+            <div class="proj-img-overlay">
+              <div class="proj-view-btn">View</div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-index">06 / 06</span><span class="proj-year">2023</span></div>
+            <h3 class="proj-title">Social Scheduler</h3>
+            <p class="proj-desc">AI-powered social media management with auto-scheduling and sentiment analysis.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">FastAPI</span>
+              <span class="proj-tag">React</span>
+              <span class="proj-tag">Redis</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ PROCESS ═══════ -->
+  <section id="process">
+    <div class="process-header">
+      <h2 class="process-title">
+        <span class="reveal-line"><span class="reveal-inner">My Process</span></span>
+      </h2>
+      <p style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:2px;color:var(--gray-600);text-transform:uppercase;">How I Work</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-title">Discover</div>
+        <p class="step-desc">Deep dive into your goals, users, and constraints. Competitive analysis and strategy mapping.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-title">Design</div>
+        <p class="step-desc">Wireframes, prototypes, and design systems. Every interaction crafted for maximum clarity.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-title">Build</div>
+        <p class="step-desc">Clean, tested, production-ready code. CI/CD pipelines, performance-first architecture.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <div class="step-title">Launch</div>
+        <p class="step-desc">Smooth deployment, monitoring setup, and post-launch support to ensure everything runs perfectly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ SKILLS ═══════ -->
+  <section id="skills">
+    <div class="skills-header-row">
+      <h2 class="skills-title">
+        <span class="reveal-line"><span class="reveal-inner">Tech Stack</span></span>
+      </h2>
+      <p style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:2px;color:var(--gray-600);text-transform:uppercase;">My Toolkit</p>
+    </div>
+
+    <div class="skills-cols">
+      <div class="skill-col">
+        <div class="skill-col-title">Frontend</div>
+        <div class="skill-item"><span class="skill-item-name">React / Next.js</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="95"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">TypeScript</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="90"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">CSS / GSAP</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="92"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">Vue.js</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="75"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">Three.js</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="65"></div></div></div>
+      </div>
+      <div class="skill-col">
+        <div class="skill-col-title">Backend</div>
+        <div class="skill-item"><span class="skill-item-name">Node.js / Express</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="88"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">Python / FastAPI</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="75"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">PostgreSQL</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="85"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">MongoDB</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="80"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">GraphQL</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="70"></div></div></div>
+      </div>
+      <div class="skill-col">
+        <div class="skill-col-title">DevOps & Tools</div>
+        <div class="skill-item"><span class="skill-item-name">Docker</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="78"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">AWS / Vercel</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="75"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">Git / CI-CD</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="90"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">Figma</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="85"></div></div></div>
+        <div class="skill-item"><span class="skill-item-name">Linux</span><div class="skill-item-bar-wrap"><div class="skill-item-bar" data-pct="72"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CONTACT ═══════ -->
+  <section id="contact">
+    <div class="contact-bg-text">CONTACT</div>
+
+    <div class="contact-top">
+      <span class="contact-section-num">05 / Contact</span>
+      <div class="contact-info-mini">
+        <a href="mailto:alex@alexchen.dev">alex@alexchen.dev</a>
+        <a href="tel:+911234567890">+91 123 456 7890</a>
+        <span style="color:var(--gray-600);font-family:var(--font-mono);font-size:0.75rem;">Mumbai, India</span>
+      </div>
+    </div>
+
+    <div class="contact-headline">
+      <div class="contact-big-text">
+        <span class="reveal-line"><span class="reveal-inner">Let's Build</span></span>
+        <span class="reveal-line"><span class="reveal-inner">Something</span></span>
+        <span class="reveal-line"><span class="reveal-inner">Great.</span></span>
+      </div>
+      <div class="contact-actions">
+        <button class="btn-cta-main" id="open-form-btn">
+          Start a Project
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+        <a href="mailto:alex@alexchen.dev" class="btn-cta-sec">
+          Send Email ✉
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Modal -->
+  <div class="contact-form-wrap" id="contact-form-wrap">
+    <div class="contact-form-inner">
+      <button class="form-close" id="close-form-btn">✕</button>
+
+      <div id="form-content">
+        <h3 class="form-title">Let's Talk.</h3>
+        <form id="contact-form" novalidate>
+          <div class="cf-row">
+            <div class="cf-group">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="cf-group">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" placeholder="your@email.com" required>
+            </div>
+          </div>
+          <div class="cf-group">
+            <label for="cf-service">Service Needed</label>
+            <select id="cf-service" name="service">
+              <option value="">Select...</option>
+              <option>Web Development</option>
+              <option>UI/UX Design</option>
+              <option>Full Stack App</option>
+              <option>Performance Audit</option>
+              <option>Technical Consulting</option>
+            </select>
+          </div>
+          <div class="cf-group">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-form-submit" id="submit-btn">
+            Send Message →
+          </button>
+        </form>
+      </div>
+
+      <div class="form-success" id="form-success">
+        <div class="form-success-icon">✓</div>
+        <div class="form-success-text">Message Sent!</div>
+        <p class="form-success-sub">I'll get back to you within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer>
+    <p class="footer-copy">© 2026 Alex Chen — All Rights Reserved</p>
+    <nav class="footer-links">
+      <a href="#hero">Top</a>
+      <a href="#about">About</a>
+      <a href="#projects-section">Work</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+    </nav>
+    <button class="footer-top-btn" onclick="gsap.to(window,{scrollTo:0,duration:1.2,ease:'power3.inOut'})">
+      Back to Top ↑
+    </button>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Platform",
+    "category": "web",
+    "description": "Full-stack e-commerce solution with real-time inventory, payment gateway integration, and admin dashboard.",
+    "tags": ["React", "Node.js", "MongoDB", "Stripe"],
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
+    "liveUrl": "#",
+    "githubUrl": "#"
+  },
+  {
+    "id": 2,
+    "title": "SaaS Analytics Dashboard",
+    "category": "web",
+    "description": "Real-time data visualization dashboard with interactive charts, dark mode, and export functionality.",
+    "tags": ["Vue.js", "D3.js", "Express", "PostgreSQL"],
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+    "liveUrl": "#",
+    "githubUrl": "#"
+  },
+  {
+    "id": 3,
+    "title": "AI Content Generator",
+    "category": "ai",
+    "description": "OpenAI-powered content generation tool with custom templates, history tracking, and team collaboration.",
+    "tags": ["Next.js", "OpenAI API", "Prisma", "TailwindCSS"],
+    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80",
+    "liveUrl": "#",
+    "githubUrl": "#"
+  },
+  {
+    "id": 4,
+    "title": "Mobile Banking App UI",
+    "category": "design",
+    "description": "Premium fintech mobile app design with seamless UX, biometric auth flow, and 40+ custom screens.",
+    "tags": ["Figma", "Prototyping", "UI/UX", "Design System"],
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
+    "liveUrl": "#",
+    "githubUrl": "#"
+  },
+  {
+    "id": 5,
+    "title": "Real Estate Platform",
+    "category": "web",
+    "description": "Property listing platform with map integration, virtual tours, mortgage calculator, and agent CRM.",
+    "tags": ["React", "Google Maps API", "Firebase", "TypeScript"],
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80",
+    "liveUrl": "#",
+    "githubUrl": "#"
+  },
+  {
+    "id": 6,
+    "title": "Social Media Scheduler",
+    "category": "ai",
+    "description": "AI-powered social media management tool with auto-scheduling, sentiment analysis, and analytics.",
+    "tags": ["Python", "FastAPI", "React", "Redis"],
+    "image": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80",
+    "liveUrl": "#",
+    "githubUrl": "#"
+  }
+]
